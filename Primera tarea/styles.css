@@ -1,0 +1,308 @@
+* {
+  cursor: url('https://cdn.cursors-4u.net/previews/purple-angel-wing-heart-a260d23e-32.webp') 32 32, auto !important;
+}
+
+@font-face {
+font-family: kawaii stitch;
+src: url(https://dl.dropbox.com/s/yjal3we9j6biyn5/Kawaii%20Stitch.ttf);}
+
+@font-face {
+src: url(https://dl.dropbox.com/s/ct0s037q78sao3f/Frighted.ttf);
+font-family: Frighted;
+}
+
+@font-face {
+font-family: pixel;
+src: url(https://dl.dropbox.com/s/kmhe7d3n18vdz5e/w95fa.woff?dl=0);
+}
+
+body {
+/*background-image: url('http://dl7.glitter-graphics.net/pub/3221/3221727ld9pex1iad.png');*/
+/*background-image: url('http://dl2.glitter-graphics.net/pub/2780/2780782cxmbiweacl.gif');*/
+/*background-image: url('http://dl6.glitter-graphics.net/pub/680/680906w8x3y9ajrg.gif'); gif stars*/
+/*background-image: url('http://dl5.glitter-graphics.net/pub/3763/3763915f354ri098j.png'); clouds*/
+/*background-image: url('http://dl9.glitter-graphics.net/pub/1999/1999049bbpmco7ean.gif');*/
+background-image: url('http://dl.glitter-graphics.net/pub/720/720231mb83imm71w.gif'); 
+/*background-image: url('http://dl9.glitter-graphics.net/pub/2751/2751979qgmjbriplq.jpg'); butterflies*/
+background-attachment: fixed;
+background-repeat: repeat;
+}
+
+a {text-decoration: none; color: rgb(47, 118, 165); }
+
+::selection {
+background: #cea9ec;
+color: #FFFFFF;
+}
+
+
+/* ------- hidden scrollbar --------*/
+html {
+overflow: scroll;
+overflow-x: hidden;
+}
+::-webkit-scrollbar {
+width: 0; /* remove scrollbar space */
+background: transparent; /* to make scrollbar invisible */
+}
+
+::-webkit-scrollbar-thumb {
+background: transparent;
+}
+/*----------------------------------*/
+
+.container{
+border-width:7px;
+  border-style:solid;
+  border-color: #599cc9;
+  border-radius: 1%;
+  /*border-image: url("https://foollovers.com/mat/menu05/51a-none.gif") 9 fill round;*/
+  margin: auto;
+  width: 884px;
+  height: 665px;
+  position: relative;
+  padding: 5px;
+  z-index: 4;
+  background-color: #6cafdb;
+  margin-top: 50px;
+}
+ 
+.container-one{
+    border-width: 1px;
+  border-style: solid;
+  border-color: white;
+  background-image: url('http://dl4.glitter-graphics.net/pub/2854/2854834inl4f85tzs.gif'); 
+  background-repeat: repeat;
+  width: 880px;
+  position: relative;
+  left: 1px;
+  height: 170px;
+  box-shadow: 0 0 6px 3px white inset;
+  z-index: 5;
+}
+
+#div2{
+    margin-top: 5px;
+    margin-left: 10px;
+
+}
+
+#div3{
+  margin-top: 5px;
+  margin-left: 100px;
+  position: absolute;
+  width: 100px;
+}
+
+#div4{
+  margin-top: -90px;
+  margin-left: 660px;
+  position: relative;
+  width: 100px;
+
+}
+ 
+#name{
+  font-family: kawaii stitch;
+  font-size: 35px;
+  -webkit-text-stroke: 0.5px rgb(226, 243, 255);
+  color: #74b0e4;
+  margin-top: 40px;
+  text-align: center;
+}
+ 
+
+.outer{
+border-width:7px;
+border-style:solid;
+border-image: url("https://dl.dropbox.com/s/v8iy6a8feyq041p/blue%20ver.png") 8 fill round;
+border-radius:15px;
+width: 115px;
+height: 115px;
+margin-top: 10px;
+}
+ 
+.inner{
+ width: 100%;
+  height: 100%;
+  background-image: url('we\ bare\ bears.jpg');
+  background-size: cover;
+}
+
+.bg, .in { box-sizing: border-box;}
+
+.bg {
+/*background: #FE82B624;*/
+
+background-image:url("http://dl7.glitter-graphics.net/pub/3221/3221727ld9pex1iad.png");
+background-repeat: repeat;
+background-size:cover;
+padding:12px; 
+width:50%;
+height: 19%;
+border:1px solid rgb(255, 255, 255);
+position: relative;
+top: -8em;
+left: 139px;
+}
+
+.in {
+background: #f9fcffe3;
+color: #000;
+padding:5px;
+/*border:1px solid rgb(38, 84, 114);*/
+font-family: pixel;
+height:100px; 
+overflow-y:auto; /* remove overflow if you don't want a scroll */
+}
+
+ 
+.intro{
+    margin-top: 7px;
+  font-family:pixel;
+  color: rgb(78, 104, 177);
+  -webkit-text-stroke: 0.5px rgb(131, 168, 235);
+  text-align: center;
+  font-size: 1.5em;
+}
+ 
+mark{
+  font-family: pixel;
+  background: linear-gradient(#4a849b 50%, rgb(10, 94, 128));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 1.5em;
+ 
+}
+
+
+.ipad{
+  border-radius: 10px;
+  padding: 1em 0.55em 1em 0.55em;
+  width: 19.5em;
+  height: 19.5em;
+  background: #d0e6ff;
+}
+
+ 
+.bgipad{
+    height: 16.5em;
+  background: white;
+  border-radius: 2px;
+  border: 2px inset #FFFFFF;
+}
+ 
+.four{
+   position: relative;
+  top: -7.5em;
+}
+
+ 
+.imgipad{
+    background-image: url("download.gif");
+    height: 15.5em;
+  width: 18em;
+  position: relative;
+  top: -16.125em;
+  left: 13px;
+  overflow-y: scroll;
+}
+
+ 
+.navi{
+  border: 1px solid #000000;
+  border-radius: 5%;
+  height: 200.5px;
+  background-image: url('bg1.jpg');
+  background-size: 300px;
+  /*background: rgb(210, 240, 253);*/
+  width: 281px;
+  position: relative;
+  top: -37.5em;
+  left: 595px;
+ 
+}
+
+button{
+  border-radius: 50px;
+  border: 2px solid #80a3b9;
+  background-image: url('http://dl6.glitter-graphics.net/pub/2731/2731276knjpbnlx57.jpg');
+  background-size: cover;
+  font-family: pixel;
+  font-size: 1.25em;
+  color: #405b6b;
+  width: 265px;
+  margin-top: 40px;
+  margin-left: 9px;
+  height: 40px;
+
+}
+
+button:hover{
+  border-color: #a7daf9;
+  color: white;
+}
+
+
+ 
+.list{
+    width: 18em;
+height: 16.25em;
+border-radius: 15px;
+border: 1px solid rgb(20, 44, 88);
+box-shadow: inset 10px 0px 6px -10px rgba(66,66,66,0.565), inset -10px 0px 6px -10px rgba(66,66,66,0.565), inset 0px 10px 6px -10px #ffffff, inset 0px -10px 6px -10px rgba(66,66,66,0.376);
+background: radial-gradient(circle, rgb(138, 206, 240) 37%, #FFFFFF 100%);
+position: relative;
+top: -36.75em;
+  left: 595px;
+}
+ 
+.top{
+    background: #557bac;
+font-family: SakeMoru;
+text-align: center;
+  color: white;
+border-radius: 10px 10px 0 0;
+padding: 0.5em;
+box-shadow: inset 10px 0px 6px -10px rgba(66,66,66,0.565), inset -10px 0px 6px -10px rgba(66,66,66,0.565), inset 0px 10px 6px -10px #ffffff, inset 0px -10px 6px -10px rgba(255, 255, 255,0.76);
+-webkit-filter: drop-shadow(0px 0px 1px black);
+  -webkit-text-stroke: 0.5px black;
+  width: 15em;
+  margin-left: 17px;
+}
+ 
+
+.bottom{
+background: linear-gradient(180deg, rgba(255,255,255,1) 0%, rgba(238,238,238,1) 100%);
+border-radius: 0px 0px 10px 10px;
+padding: 0.9em;
+box-shadow: inset 10px 0px 6px -10px rgba(66,66,66,0.565), inset -10px 0px 6px -10px rgba(66,66,66,0.565), inset 0px 10px 6px -10px #ffffff, inset 0px -10px 6px -10px rgba(255, 255, 255,0.76);
+-webkit-filter: drop-shadow(0px 0px 1px black);
+  font-family: pixel;
+  color: black;
+  width: 14.2em;
+  margin-left: 17px;
+  height: 7em;
+  line-height: 1.375em;
+  overflow-y: scroll;
+}
+
+.listtitle{
+  font-family: kawaii stitch;
+  font-size: 25px;
+  color: #4a779b;
+  -webkit-text-stroke: 0.25px #d5f3ff;
+  text-align: center;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+ol{margin-top: 10px;
+  margin-left: -15px;
+}
+
+.thiswlink:hover{
+
+color: #cea9ec;
+
+}
